@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم المذاق - أرقى المطاعم العربية</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- خطوط جوجل -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;600;700;900&family=Tajawal:wght@300;400;500;700;800;900&family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <!-- أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- شريط التنقل العلوي -->
+    <nav class="navbar" id="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-utensils logo-icon"></i>
+                <span class="logo-text">المذاق</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="#appetizers" class="nav-link"><i class="fas fa-leaf"></i> المقبلات</a></li>
+                <li><a href="#main-dishes" class="nav-link"><i class="fas fa-drumstick-bite"></i> الأطباق الرئيسية</a></li>
+                <li><a href="#offers" class="nav-link"><i class="fas fa-tags"></i> العروض</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fas fa-phone-alt"></i> اتصل بنا</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="cart-btn"><i class="fas fa-shopping-cart"></i><span class="cart-count">3</span></button>
+                <button class="user-btn"><i class="fas fa-user"></i></button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- قسم الهيدر الرئيسي المتحرك -->
+    <section class="hero-section" id="home">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80')">
+                <div class="slide-content">
+                    <span class="slide-subtitle">مرحباً بكم في</span>
+                    <h1 class="slide-title">مطعم <span class="highlight">المذاق</span></h1>
+                    <p class="slide-desc">تجرية طعام استثنائية في عالم من النكهات الشرقية والغربية</p>
+                    <div class="slide-buttons">
+                        <a href="#menu" class="btn btn-primary">اطلب الآن <i class="fas fa-arrow-left"></i></a>
+                        <a href="#gallery" class="btn btn-secondary">معرض الصور <i class="fas fa-images"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80')">
+                <div class="slide-content">
+                    <span class="slide-subtitle">أشهى الأطباق</span>
+                    <h2 class="slide-title">نكهات <span class="highlight">عالمية</span></h2>
+                    <p class="slide-desc">نقدم لكم أفضل المأكولات من مختلف المطابخ العالمية</p>
+                    <div class="slide-buttons">
+                        <a href="#menu" class="btn btn-primary">استكشف القائمة <i class="fas fa-arrow-left"></i></a>
+                        <a href="#offers" class="btn btn-secondary">العروض <i class="fas fa-gift"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80')">
+                <div class="slide-content">
+                    <span class="slide-subtitle">تخفيضات تصل إلى 30%</span>
+                    <h2 class="slide-title">عروض <span class="highlight">خاصة</span></h2>
+                    <p class="slide-desc">عروض حصرية على جميع الأطباق الرئيسية</p>
+                    <div class="slide-buttons">
+                        <a href="#offers" class="btn btn-primary">احجز الآن <i class="fas fa-arrow-left"></i></a>
+                        <a href="#contact" class="btn btn-secondary">تواصل معنا <i class="fas fa-headset"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="slider-prev"><i class="fas fa-chevron-right"></i></button>
+            <button class="slider-next"><i class="fas fa-chevron-left"></i></button>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <!-- قسم الإحصائيات -->
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stat-item">
+                <i class="fas fa-utensils stat-icon"></i>
+                <h3 class="stat-number" data-target="150">0</h3>
+                <p class="stat-label">طبق شهي</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-users stat-icon"></i>
+                <h3 class="stat-number" data-target="5000">0</h3>
+                <p class="stat-label">زبون سعيد</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-clock stat-icon"></i>
+                <h3 class="stat-number" data-target="24">0</h3>
+                <p class="stat-label">ساعة خدمة</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-award stat-icon"></i>
+                <h3 class="stat-number" data-target="25">0</h3>
+                <p class="stat-label">جائزة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المقبلات -->
+    <section class="menu-section" id="appetizers">
+        <div class="section-header">
+            <span class="section-tag">مقبلاتنا الشهية</span>
+            <h2 class="section-title">أطباق <span class="title-highlight">المقبلات</span></h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">ابدأ وجبتك بأشهى المقبلات الشرقية والغربية</p>
+        </div>
+
+        <div class="menu-grid">
+            <!-- بطاقة باذنجان مقلي -->
+            <div class="food-card" id="app-1">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1603210157985-68a921dbef1c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="باذنجان مقلي">
+                    <div class="card-overlay">
+                        <button class="quick-view"><i class="fas fa-eye"></i> عرض سريع</button>
+                    </div>
+                    <span class="card-badge badge-veg"><i class="fas fa-leaf"></i> نباتي</span>
+                    <span class="card-badge badge-popular"><i class="fas fa-fire"></i> الأكثر طلباً</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="card-title">باذنجان مطهو بزيت الزيتون</h3>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(4.8)</span>
+                        </div>
+                    </div>
+                    <p class="card-desc">باذنجان طازج مطهو بزيت الزيتون البكر مع الثوم المهروس والأعشاب الطازجة والصنوبر المحمص</p>
+                    <div class="card-features">
+                        <span><i class="fas fa-clock"></i> 15 دقيقة</span>
+                        <span><i class="fas fa-fire"></i> 280 سعرة</span>
+                        <span><i class="fas fa-check-circle" style="color: var(--accent-color);"></i> متوفر</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="card-price">
+                            <span class="current-price">3500</span>
+                            <span class="currency">ل.س</span>
+                            <span class="old-price">4000</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="add-to-cart"><i class="fas fa-cart-plus"></i> أضف</button>
+                            <button class="favorite"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- بطاقة سلطة المذاق -->
+            <div class="food-card" id="app-2">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="سلطة المذاق">
+                    <div class="card-overlay">
+                        <button class="quick-view"><i class="fas fa-eye"></i> عرض سريع</button>
+                    </div>
+                    <span class="card-badge badge-recommended"><i class="fas fa-crown"></i> موصى به</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="card-title">سلطة المذاق الخاصة</h3>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(5.0)</span>
+                        </div>
+                    </div>
+                    <p class="card-desc">خضروات موسمية طازجة مع جبنة الفيتا والزيتون الأسود والأخضر والخل البلسمي العتيق</p>
+                    <div class="card-features">
+                        <span><i class="fas fa-clock"></i> 10 دقائق</span>
+                        <span><i class="fas fa-fire"></i> 180 سعرة</span>
+                        <span><i class="fas fa-check-circle" style="color: var(--accent-color);"></i> متوفر</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="card-price">
+                            <span class="current-price">4500</span>
+                            <span class="currency">ل.س</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="add-to-cart"><i class="fas fa-cart-plus"></i> أضف</button>
+                            <button class="favorite"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- بطاقة حساء الفطر -->
+            <div class="food-card" id="app-3">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="حساء الفطر">
+                    <div class="card-overlay">
+                        <button class="quick-view"><i class="fas fa-eye"></i> عرض سريع</button>
+                    </div>
+                    <span class="card-badge badge-chef"><i class="fas fa-star"></i> اختيار الشيف</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="card-title">حساء الفطر الكريمي</h3>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(5.0)</span>
+                        </div>
+                    </div>
+                    <p class="card-desc">حساء كريمي غني مصنوع من أجود أنواع الفطر الطازج مع كريمة الطبخ الطازجة والأعشاب العطرية</p>
+                    <div class="card-features">
+                        <span><i class="fas fa-clock"></i> 20 دقيقة</span>
+                        <span><i class="fas fa-fire"></i> 320 سعرة</span>
+                        <span><i class="fas fa-check-circle" style="color: var(--accent-color);"></i> متوفر</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="card-price">
+                            <span class="current-price">5000</span>
+                            <span class="currency">ل.س</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="add-to-cart"><i class="fas fa-cart-plus"></i> أضف</button>
+                            <button class="favorite"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- بطاقة ورق عنب -->
+            <div class="food-card" id="app-4">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="ورق عنب">
+                    <div class="card-overlay">
+                        <button class="quick-view"><i class="fas fa-eye"></i> عرض سريع</button>
+                    </div>
+                    <span class="card-badge badge-veg"><i class="fas fa-leaf"></i> نباتي</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="card-title">ورق عنب بالزيت</h3>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(4.7)</span>
+                        </div>
+                    </div>
+                    <p class="card-desc">ورق عنب طازج محشي بخليط الأرز والبهارات السرية مع عصير الليمون وزيت الزيتون</p>
+                    <div class="card-features">
+                        <span><i class="fas fa-clock"></i> 25 دقيقة</span>
+                        <span><i class="fas fa-fire"></i> 200 سعرة</span>
+                        <span><i class="fas fa-check-circle" style="color: var(--accent-color);"></i> متوفر</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="card-price">
+                            <span class="current-price">3800</span>
+                            <span class="currency">ل.س</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="add-to-cart"><i class="fas fa-cart-plus"></i> أضف</button>
+                            <button class="favorite"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- بطاقة حمص -->
+            <div class="food-card" id="app-5">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="حمص">
+                    <div class="card-overlay">
+                        <button class="quick-view"><i class="fas fa-eye"></i> عرض سريع</button>
+                    </div>
+                    <span class="card-badge badge-veg"><i class="fas fa-leaf"></i> نباتي</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="card-title">حمص باللحمة</h3>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(5.0)</span>
+                        </div>
+                    </div>
+                    <p class="card-desc">حمص طري بالطحينة مع لحم الغنم المفروم والصنوبر المحمص وزيت الزيتون البكر</p>
+                    <div class="card-features">
+                        <span><i class="fas fa-clock"></i> 15 دقيقة</span>
+                        <span><i class="fas fa-fire"></i> 350 سعرة</span>
+                        <span><i class="fas fa-check-circle" style="color: var(--accent-color);"></i> متوفر</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="card-price">
+                            <span class="current-price">4200</span>
+                            <span class="currency">ل.س</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="add-to-cart"><i class="fas fa-cart-plus"></i> أضف</button>
+                            <button class="favorite"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- بطاقة متبل -->
+            <div class="food-card" id="app-6">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="متبل">
+                    <div class="card-overlay">
+                        <button class="quick-view"><i class="fas fa-eye"></i> عرض سريع</button>
+                    </div>
+                    <span class="card-badge badge-veg"><i class="fas fa-leaf"></i> نباتي</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="card-title">متبل باذنجان</h3>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(4.9)</span>
+                        </div>
+                    </div>
+                    <p class="card-desc">باذنجان مشوي مع الطحينة واللبن الزبادي والثوم، يقدم مع زيت الزيتون والنعناع</p>
+                    <div class="card-features">
+                        <span><i class="fas fa-clock"></i> 15 دقيقة</span>
+                        <span><i class="fas fa-fire"></i> 220 سعرة</span>
+                        <span><i class="fas fa-check-circle" style="color: var(--accent-color);"></i> متوفر</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="card-price">
+                            <span class="current-price">3600</span>
+                            <span class="currency">ل.س</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="add-to-cart"><i class="fas fa-cart-plus"></i> أضف</button>
+                            <button class="favorite"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم Banner ترويجي -->
+    <section class="promo-banner">
+        <div class="promo-content">
+            <h3>عرض اليوم الخاص</h3>
+            <h2>اشتر 2 واحصل على 1 مجاناً</h2>
+            <p>على جميع الأطباق الرئيسية</p>
+            <a href="#offers" class="btn btn-promo">استفد من العرض <i class="fas fa-arrow-left"></i></a>
+        </div>
+        <div class="promo-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="عرض خاص">
+        </div>
+    </section>
+
+    <!-- قسم الأطباق الرئيسية -->
+    <section class="menu-section" id="main-dishes">
+        <div class="section-header">
+            <span class="section-tag">أطباقنا الرئيسية</span>
+            <h2 class="section-title">قائمة <span class="title-highlight">الطهاة</span></h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">اختر طبقك المفضل من أشهى الأطباق الرئيسية</p>
+        </div>
+
+        <div class="menu-grid">
+            <!-- بطاقة ستيك لحم -->
+            <div class="food-card food-card--main" id="main-1">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="ستيك لحم">
+                    <div class="card-overlay">
+                        <button class="quick-view"><i class="fas fa-eye"></i> عرض سريع</button>
+                    </div>
+                    <div class="card-badges-group">
+                        <span class="card-badge badge-hot"><i class="fas fa-pepper-hot"></i> حار</span>
+                        <span class="card-badge badge-recommended"><i class="fas fa-crown"></i> موصى به</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="card-title">ستيك لحم بقر</h3>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(5.0)</span>
+                        </div>
+                    </div>
+                    <p class="card-desc">ستيك لحم بقر مشوي بدرجة استواء متوسطة مع صلصة الفلفل الأسود والبطاطس المشوية والخضروات الموسمية</p>
+                    <div class="card-features">
+                        <span><i class="fas fa-clock"></i> 30 دقيقة</span>
+                        <span><i class="fas fa-fire"></i> 650 سعرة</span>
+                        <span><i class="fas fa-check-circle" style="color: var(--accent-color);"></i> متوفر</span>
+                        <span><i class="fas fa-utensils"></i> 2 شخص</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="card-price">
+                            <span class="current-price">5500</span>
+                            <span class="currency">ل.س</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="add-to-cart"><i class="fas fa-cart-plus"></i> أضف</button>
+                            <button class="favorite"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- بطاقة ريزو -->
+            <div class="food-card food-card--main" id="main-2">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="ريزو">
+                    <div class="card-overlay">
+                        <button class="quick-view"><i class="fas fa-eye"></i> عرض سريع</button>
+                    </div>
+                    <span class="card-badge badge-chef"><i class="fas fa-star"></i> اختيار الشيف</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="card-title">ريزو بالدجاج والزعفران</h3>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(4.9)</span>
+                        </div>
+                    </div>
+                    <p class="card-desc">رز بسمتي طويل مع الزعفران الإيراني وقطع الدجاج المقرمش والصلصة الخاصة مع المكسرات</p>
+                    <div class="card-features">
+                        <span><i class="fas fa-clock"></i> 25 دقيقة</span>
+                        <span><i class="fas fa-fire"></i> 580 سعرة</span>
+                        <span><i class="fas fa-check-circle" style="color: var(--accent-color);"></i> متوفر</span>
+                        <span><i class="fas fa-utensils"></i> 1-2 شخص</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="card-price">
+                            <span class="current-price">6000</span>
+                            <span class="currency">ل.س</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="add-to-cart"><i class="fas fa-cart-plus"></i> أضف</button>
+                            <button class="favorite"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- بطاقة كلاسيك بركر -->
+            <div class="food-card food-card--main" id="main-3">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="برجر كلاسيك">
+                    <div class="card-overlay">
+                        <button class="quick-view"><i class="fas fa-eye"></i> عرض سريع</button>
+                    </div>
+                    <span class="card-badge badge-popular"><i class="fas fa-fire"></i> الأكثر مبيعاً</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="card-title">كلاسيك بركر</h3>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(5.0)</span>
+                        </div>
+                    </div>
+                    <p class="card-desc">شريحة لحم بقري 200 جرام مشوية على الفحم مع الجبنة الذائبة والخس والطماطم والبصل والصلصة السرية</p>
+                    <div class="card-features">
+                        <span><i class="fas fa-clock"></i> 20 دقيقة</span>
+                        <span><i class="fas fa-fire"></i> 750 سعرة</span>
+                        <span><i class="fas fa-check-circle" style="color: var(--accent-color);"></i> متوفر</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="card-price">
+                            <span class="current-price">6000</span>
+                            <span class="currency">ل.س</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="add-to-cart"><i class="fas fa-cart-plus"></i> أضف</button>
+                            <button class="favorite"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- بطاقة بركر دجاج -->
+            <div class="food-card food-card--main" id="main-4">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1615297928064-249773faece1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="برجر دجاج">
+                    <div class="card-overlay">
+                        <button class="quick-view"><i class="fas fa-eye"></i> عرض سريع</button>
+                    </div>
+                    <span class="card-badge badge-offer"><i class="fas fa-tag"></i> -20%</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="card-title">بركر دجاج مقرمش</h3>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(4.8)</span>
+                        </div>
+                    </div>
+                    <p class="card-desc">صدر دجاج مقرمش مع صلصة الرانش الخاصة وشرائح الطماطم والخس والمخلل وجبنة الشيدر</p>
+                    <div class="card-features">
+                        <span><i class="fas fa-clock"></i> 20 دقيقة</span>
+                        <span><i class="fas fa-fire"></i> 580 سعرة</span>
+                        <span><i class="fas fa-check-circle" style="color: var(--accent-color);"></i> متوفر</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="card-price">
+                            <span class="current-price">4000</span>
+                            <span class="currency">ل.س</span>
+                            <span class="old-price">5000</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="add-to-cart"><i class="fas fa-cart-plus"></i> أضف</button>
+                            <button class="favorite"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- بطاقة مقلوبة دجاج -->
+            <div class="food-card food-card--main" id="main-5">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1626779854404-8d0c6b3c9f1b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="مقلوبة">
+                    <div class="card-overlay">
+                        <button class="quick-view"><i class="fas fa-eye"></i> عرض سريع</button>
+                    </div>
+                    <span class="card-badge badge-chef"><i class="fas fa-star"></i> الطبق الشهي</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="card-title">مقلوبة دجاج</h3>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(5.0)</span>
+                        </div>
+                    </div>
+                    <p class="card-desc">أرز بسمتي مع دجاج مشوي ومقلي وخضار مقلية مع اللوز والصنوبر</p>
+                    <div class="card-features">
+                        <span><i class="fas fa-clock"></i> 40 دقيقة</span>
+                        <span><i class="fas fa-fire"></i> 850 سعرة</span>
+                        <span><i class="fas fa-check-circle" style="color: var(--accent-color);"></i> متوفر</span>
+                        <span><i class="fas fa-utensils"></i> 3 أشخاص</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="card-price">
+                            <span class="current-price">8500</span>
+                            <span class="currency
